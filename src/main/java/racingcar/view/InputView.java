@@ -1,14 +1,15 @@
 package racingcar.view;
 
 import camp.nextstep.edu.missionutils.Console;
-import racingcar.validation.InputValidation;
+import racingcar.validation.InputValidator;
+
 import java.util.Arrays;
 import java.util.List;
 
 public class InputView {
     public static List<String> inputCarName() {
         String input = Console.readLine();
-        InputValidation.validateCarName(input);
+        InputValidator.validateCarName(input);
         String[] inputNames = input.split(",");
 
         return Arrays.asList(inputNames);
@@ -16,7 +17,7 @@ public class InputView {
 
     public static int inputCounts() {
         String input = Console.readLine();
-        InputValidation.validateCounts(input);
+        InputValidator.validateCounts(input);
         return Integer.parseInt(input);
     }
 }

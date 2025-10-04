@@ -1,14 +1,14 @@
 package racingcar.model;
 
 import camp.nextstep.edu.missionutils.Randoms;
-import racingcar.validation.InputValidation;
+import racingcar.validation.InputValidator;
 
 public class Car {
     private final String name;
     private int position;
 
     public Car(String name) {
-        InputValidation.validateInput(name);
+        InputValidator.validateCarName(name);
         this.name = name;
         this.position = 0;
     }
